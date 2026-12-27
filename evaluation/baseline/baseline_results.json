@@ -1,0 +1,954 @@
+{
+  "run_id": "eval_baseline_acf13f66",
+  "label": "Baseline \u2014 Dense FAISS (top_k=4)",
+  "phase": "baseline",
+  "created_at": "2026-12-27T10:28:46.944420+00:00",
+  "config": {
+    "model": "Ministral 3 3B Instruct 2512",
+    "revision": "eb599d408350ea2bb60452cb86be7c7b2fc28227",
+    "quantization": "Q4_K_M",
+    "chunk_size": 750,
+    "chunk_overlap": 120,
+    "top_k": 4,
+    "retrieval_mode": "dense",
+    "prompt_version": "v1_strict_grounded",
+    "max_tokens": 110,
+    "temperature": 0.1,
+    "dataset_version": "1.0",
+    "document_id": "doc_28f92a4a9b"
+  },
+  "summary": {
+    "total_questions": 25,
+    "easy_count": 10,
+    "hard_count": 10,
+    "unanswerable_count": 5,
+    "answerable_accuracy_pct": 65.0,
+    "answerable_accuracy_ratio": "13/20",
+    "answerable_partial_score_pct": 67.5,
+    "easy_accuracy_pct": 70.0,
+    "easy_accuracy_ratio": "7/10",
+    "hard_accuracy_pct": 60.0,
+    "hard_accuracy_ratio": "6/10",
+    "abstention_accuracy_pct": 100.0,
+    "abstention_ratio": "5/5",
+    "false_answers_unanswerable": 0,
+    "citation_validity_pct": 80.0,
+    "recall_at_k_pct": 85.0,
+    "unsupported_claims_count": 2,
+    "unsupported_claims_pct": 8.0,
+    "latency_first_ms": 59439.7,
+    "latency_warm_avg_ms": 51512.2,
+    "latency_avg_ms": 51829.3,
+    "latency_median_ms": 51226.1,
+    "latency_max_ms": 83626.3,
+    "memory_baseline_rss_mb": 82.1,
+    "memory_post_load_rss_mb": 3992.7,
+    "memory_peak_rss_mb": 4299.5,
+    "system_ram_percent": 37.4,
+    "model_load_time_s": 5.233
+  },
+  "results": [
+    {
+      "question_id": "E01",
+      "category": "easy",
+      "question": "Which university is Nandha Engineering College affiliated to?",
+      "expected_answer": "Anna University Chennai.",
+      "expected_pages": [
+        1
+      ],
+      "generated_answer": "Anna University, Chennai",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 1,
+          "passage": "affiliated to Anna University Chennai",
+          "chunk_id": "doc_28f92a4a9b_p1_c0",
+          "section_heading": "NANDHA ENGINEERING COLLEGE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        1,
+        5,
+        5,
+        6
+      ],
+      "top_retrieval_score": 0.7567,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 59439.7,
+      "memory_rss_mb": 4282.0,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "E02",
+      "category": "easy",
+      "question": "From which academic year is the R22 B.Tech AI and Data Science curriculum applicable?",
+      "expected_answer": "Academic Year 2024-2025 onwards.",
+      "expected_pages": [
+        1
+      ],
+      "generated_answer": "2024-2025",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 1,
+          "passage": "[This Curriculum and Syllabi are applicable to Students admitted from the Academic Year 2024-2025 onwards]",
+          "chunk_id": "doc_28f92a4a9b_p1_c0",
+          "section_heading": "NANDHA ENGINEERING COLLEGE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        5,
+        73,
+        1,
+        144
+      ],
+      "top_retrieval_score": 0.7333,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 53006.8,
+      "memory_rss_mb": 4282.1,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "E03",
+      "category": "easy",
+      "question": "What is the course code and category of Professional Communication - I in Semester I?",
+      "expected_answer": "Course code 22EYA01, category HSMC, with 3 credits.",
+      "expected_pages": [
+        5,
+        12
+      ],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        39,
+        21,
+        6,
+        10
+      ],
+      "top_retrieval_score": 0.8011,
+      "recall_at_k": 0.0,
+      "citation_valid": 0,
+      "correctness_score": 0.0,
+      "unsupported_claim": 0,
+      "latency_ms": 40803.0,
+      "memory_rss_mb": 4282.1,
+      "needs_human_review": 1,
+      "notes": "Incorrect abstention on answerable question (retrieval or prompt miss)."
+    },
+    {
+      "question_id": "E04",
+      "category": "easy",
+      "question": "What is the prerequisite for Professional Communication - II (22EYA02)?",
+      "expected_answer": "22EYA01 (Professional Communication - I).",
+      "expected_pages": [
+        6,
+        12
+      ],
+      "generated_answer": "22EYA01",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 39,
+          "passage": "PREREQUISITE : 22EYA01",
+          "chunk_id": "doc_28f92a4a9b_p39_c103",
+          "section_heading": "22EYA02- PROFESSIONAL COMMUNICATION- II",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        39,
+        21,
+        6,
+        110
+      ],
+      "top_retrieval_score": 0.8601,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 14611.4,
+      "memory_rss_mb": 4282.1,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "E05",
+      "category": "easy",
+      "question": "What is the course code for Artificial Intelligence in Semester III?",
+      "expected_answer": "22AIC05 (category PCC, 3 credits).",
+      "expected_pages": [
+        7
+      ],
+      "generated_answer": "22AIC05",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 7,
+          "passage": "22AIC05 Artificial intelligence",
+          "chunk_id": "doc_28f92a4a9b_p7_c16",
+          "section_heading": "SEMESTER: III",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        71,
+        79,
+        7,
+        138
+      ],
+      "top_retrieval_score": 0.8134,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 43680.7,
+      "memory_rss_mb": 4282.1,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "E06",
+      "category": "easy",
+      "question": "Which semester offers Deep Learning (22AIC13)?",
+      "expected_answer": "Semester V.",
+      "expected_pages": [
+        9
+      ],
+      "generated_answer": "Semester V",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 9,
+          "passage": "22AIC13 Deep Learning ... SEMESTER: V",
+          "chunk_id": "doc_28f92a4a9b_p9_c20",
+          "section_heading": "SEMESTER: V",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        112,
+        116,
+        9,
+        156
+      ],
+      "top_retrieval_score": 0.8442,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 48023.1,
+      "memory_rss_mb": 4282.1,
+      "needs_human_review": 1,
+      "notes": "Key-term match 0.67; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "E07",
+      "category": "easy",
+      "question": "How many credits are assigned to Project Work (22AID01) in Semester VIII?",
+      "expected_answer": "10 credits (20 practical hours per week).",
+      "expected_pages": [
+        11,
+        17
+      ],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        11,
+        132,
+        11,
+        218
+      ],
+      "top_retrieval_score": 0.7725,
+      "recall_at_k": 1.0,
+      "citation_valid": 0,
+      "correctness_score": 0.0,
+      "unsupported_claim": 0,
+      "latency_ms": 49552.6,
+      "memory_rss_mb": 4298.3,
+      "needs_human_review": 1,
+      "notes": "Incorrect abstention on answerable question (retrieval or prompt miss)."
+    },
+    {
+      "question_id": "E08",
+      "category": "easy",
+      "question": "What is the total number of credits for the entire B.Tech AI and Data Science R22 program?",
+      "expected_answer": "161 total credits.",
+      "expected_pages": [
+        18
+      ],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        5,
+        1,
+        8,
+        7
+      ],
+      "top_retrieval_score": 0.7422,
+      "recall_at_k": 0.0,
+      "citation_valid": 0,
+      "correctness_score": 0.0,
+      "unsupported_claim": 0,
+      "latency_ms": 58209.1,
+      "memory_rss_mb": 4299.5,
+      "needs_human_review": 1,
+      "notes": "Incorrect abstention on answerable question (retrieval or prompt miss)."
+    },
+    {
+      "question_id": "E09",
+      "category": "easy",
+      "question": "What is the course code for Blockchain Technology under Vertical IV (IoT)?",
+      "expected_answer": "22AIX32 (3 credits, PEC).",
+      "expected_pages": [
+        16
+      ],
+      "generated_answer": "22AIX32",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 16,
+          "passage": "22AIX32 Blockchain Technology",
+          "chunk_id": "doc_28f92a4a9b_p16_c36",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        16,
+        16,
+        188,
+        184
+      ],
+      "top_retrieval_score": 0.8449,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 51226.1,
+      "memory_rss_mb": 4227.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "E10",
+      "category": "easy",
+      "question": "What is the course code for Principles of Management under Management Electives?",
+      "expected_answer": "22GEA02 (3 credits, HSMC).",
+      "expected_pages": [
+        17
+      ],
+      "generated_answer": "22GEA02",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 17,
+          "passage": "22GEA02 Principles of Management",
+          "chunk_id": "doc_28f92a4a9b_p17_c39",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        230,
+        17,
+        11,
+        204
+      ],
+      "top_retrieval_score": 0.7989,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 51364.0,
+      "memory_rss_mb": 4227.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H01",
+      "category": "hard",
+      "question": "How do the total credits and Professional Core Courses (PCC) credits in the R22 curriculum compare against the AICTE Model Curriculum recommendations?",
+      "expected_answer": "R22 has 161 total credits (53 PCC credits, 32.9%) compared to AICTE's recommended 163 total credits (59 PCC credits, 36%).",
+      "expected_pages": [
+        18
+      ],
+      "generated_answer": "{\n  \"answer\": \"AICTE Model recommends 36% PCC credits; Nandha Engineering College\u2019s R22 curriculum allocates 32.9% PCC credits.\",\n  \"abstained\": false,\n  \"citations\": [\n    {\n      \"page\": 1,\n      \"quote\": \"PCC: 32.9% (vs. AICTE Model 36%)\"\n    },\n    {\n      \"page\": 1,\n      \"quote\": \"AICTE",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 18,
+          "passage": "18 | P a g e A p p r o v e d b y T w e l f t h A c a d e m i c C o u n c i l \n \n \n \n \nSemester/ \nCategory \nHSMC \nBSC \nPCC \nESC \nEEC \nPEC \nOEC \nTotal \nI \n4 \n8 \n \n10 \n \n \n \n22 \nII \n4 \n7 \n \n12 \n \n \n \n23 \nIII \n \n4 \n19",
+          "chunk_id": "doc_28f92a4a9b_p18_c42",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        18,
+        5,
+        7,
+        6
+      ],
+      "top_retrieval_score": 0.7975,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 0.0,
+      "unsupported_claim": 1,
+      "latency_ms": 69094.3,
+      "memory_rss_mb": 4227.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 0.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H02",
+      "category": "hard",
+      "question": "Which semester carries the highest total credit load in the R22 curriculum, and how many credits does it have?",
+      "expected_answer": "Semester IV has the highest load with 25 credits (7 BSC + 18 PCC).",
+      "expected_pages": [
+        18,
+        8
+      ],
+      "generated_answer": "Semester VII carries the highest total credit load with 16 credits (per AICTE Credits column).",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 18,
+          "passage": "Total: 161 credits (Semester VII)",
+          "chunk_id": "doc_28f92a4a9b_p18_c42",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        },
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 18,
+          "passage": "AICTE Credits: 16 (Semester VII)",
+          "chunk_id": "doc_28f92a4a9b_p18_c42",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        5,
+        18,
+        6,
+        212
+      ],
+      "top_retrieval_score": 0.714,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 0.0,
+      "unsupported_claim": 1,
+      "latency_ms": 73213.8,
+      "memory_rss_mb": 4227.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 0.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H03",
+      "category": "hard",
+      "question": "Compare the Programme Elective Courses (PEC) credit allocation and percentage in R22 against the AICTE Model Curriculum.",
+      "expected_answer": "R22 allocates 21 PEC credits (13.0%), whereas AICTE recommends 12 PEC credits (7%).",
+      "expected_pages": [
+        18
+      ],
+      "generated_answer": "{\n  \"answer\": \"PEC credits: AICTE Model = 12, R22 = 21; PEC %: AICTE Model = 7%, R22 = 13%\",\n  \"abstained\": false,\n  \"citations\": [\n    {\n      \"page\": 18,\n      \"quote\": \"PEC: AICTE Model CURRI % = 7% | R22 Total PEC credits = 21\"\n    },\n    {\n      \"",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 18,
+          "passage": "18 | P a g e A p p r o v e d b y T w e l f t h A c a d e m i c C o u n c i l \n \n \n \n \nSemester/ \nCategory \nHSMC \nBSC \nPCC \nESC \nEEC \nPEC \nOEC \nTotal \nI \n4 \n8 \n \n10 \n \n \n \n22 \nII \n4 \n7 \n \n12 \n \n \n \n23 \nIII \n \n4 \n19",
+          "chunk_id": "doc_28f92a4a9b_p18_c42",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        18,
+        15,
+        5,
+        11
+      ],
+      "top_retrieval_score": 0.7599,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 79832.2,
+      "memory_rss_mb": 4227.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H04",
+      "category": "hard",
+      "question": "What are the prerequisites listed for Algorithms (22AIC06) and Data Structures using C Laboratory (22AIP01)?",
+      "expected_answer": "Algorithms (22AIC06) requires 22AIC01 (Data Structures using C), and Data Structures using C Laboratory (22AIP01) lists 22CSP01 as prerequisite.",
+      "expected_pages": [
+        7,
+        13
+      ],
+      "generated_answer": "Prerequisite for **22AIC06 (ALGORITHMS)** is **22AIC01**",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 73,
+          "passage": "PRE-REQUISITE : 22AIC01",
+          "chunk_id": "doc_28f92a4a9b_p73_c200",
+          "section_heading": "22AIC06 - ALGORITHMS",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        49,
+        43,
+        73,
+        81
+      ],
+      "top_retrieval_score": 0.8905,
+      "recall_at_k": 0.0,
+      "citation_valid": 1,
+      "correctness_score": 0.5,
+      "unsupported_claim": 0,
+      "latency_ms": 50603.0,
+      "memory_rss_mb": 4122.2,
+      "needs_human_review": 1,
+      "notes": "Key-term match 0.50; recall@k=0.0; citation_valid=1."
+    },
+    {
+      "question_id": "H05",
+      "category": "hard",
+      "question": "List the credit breakdown across all eight semesters that sum to the 161 total credits.",
+      "expected_answer": "22 + 23 + 23 + 25 + 22 + 20 + 16 + 10 = 161 credits across Semesters I to VIII.",
+      "expected_pages": [
+        18
+      ],
+      "generated_answer": "{\n  \"answer\": \"Semester credits: I (22), II (23), III (23), IV (25), V (22), VI (20), VII (16), VIII (10).\",\n  \"abstained\": false,\n  \"citations\": [\n    {\"page\": 18, \"quote\": \"Total credits across all semesters: 161\"},\n    {\"page\": 18, \"quote\": \"Semester-wise totals: I",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 18,
+          "passage": "18 | P a g e A p p r o v e d b y T w e l f t h A c a d e m i c C o u n c i l \n \n \n \n \nSemester/ \nCategory \nHSMC \nBSC \nPCC \nESC \nEEC \nPEC \nOEC \nTotal \nI \n4 \n8 \n \n10 \n \n \n \n22 \nII \n4 \n7 \n \n12 \n \n \n \n23 \nIII \n \n4 \n19",
+          "chunk_id": "doc_28f92a4a9b_p18_c42",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        18,
+        8,
+        10,
+        11
+      ],
+      "top_retrieval_score": 0.7134,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 83626.3,
+      "memory_rss_mb": 4122.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H06",
+      "category": "hard",
+      "question": "Which courses under Vertical I (Machine Intelligence) have course codes 22AIX01 through 22AIX05?",
+      "expected_answer": "22AIX01 Knowledge Engineering, 22AIX02 Recommender Systems, 22AIX03 Soft Computing, 22AIX04 Optimization Techniques, and 22AIX05 Computer Vision.",
+      "expected_pages": [
+        15
+      ],
+      "generated_answer": "{\n  \"answer\": \"Courses with codes 22AIX01\u201305: Knowledge Engineering (22AIX01), Recommender Systems (22AIX02), Soft Computing (22AIX03), Optimization Techniques (22AIX04), Computer Vision (22AIX05).\",\n  \"abstained\": false,\n  \"citations\": [\n    {\"page\": 15, \"quote\": \"22AIX01 Knowledge Engineering",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 15,
+          "passage": "15 | P a g e A p p r o v e d b y T w e l f t h A c a d e m i c C o u n c i l \n(C) Programme Elective Courses (PEC) \nVertical I : Machine Intelligence \nS.NO. COURSE \nCODE \nCOURSE TITLE \nCATEGORY \nPRE- \nREQUISITE \nCONTACT",
+          "chunk_id": "doc_28f92a4a9b_p15_c33",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        15,
+        15,
+        112,
+        16
+      ],
+      "top_retrieval_score": 0.783,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 67711.7,
+      "memory_rss_mb": 4122.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H07",
+      "category": "hard",
+      "question": "In the 22AIC10 Machine Learning course, what are the weightages of CO1, CO2, and CO3 in the end semester examination?",
+      "expected_answer": "CO1 has 20%, CO2 has 20%, and CO3 (apply unsupervised learning) has 20% or as listed on page 95.",
+      "expected_pages": [
+        95
+      ],
+      "generated_answer": "20% for CO1, 20% for CO2, and 20% for CO3",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 95,
+          "passage": "Weightage of COs in End Semester Examination: CO1 20%, CO2 20%, CO3 20%",
+          "chunk_id": "doc_28f92a4a9b_p95_c260",
+          "section_heading": "22AIC10 - MACHINE LEARNING",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        101,
+        95,
+        55,
+        158
+      ],
+      "top_retrieval_score": 0.8051,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 51526.1,
+      "memory_rss_mb": 4122.2,
+      "needs_human_review": 0,
+      "notes": "Key-term match 1.00; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H08",
+      "category": "hard",
+      "question": "Which Employability Enhancement Courses (EEC) appear in Semesters VII and VIII, and what is the combined EEC credit total?",
+      "expected_answer": "22GED02 Internship/Industrial Training (2 credits, Sem VII) and 22AID01 Project Work (10 credits, Sem VIII), totaling 12 EEC credits.",
+      "expected_pages": [
+        11,
+        17,
+        18
+      ],
+      "generated_answer": "Only Semester VII lists EEC courses: Internship/Industrial Training (22GED02) with 20 credits.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        11,
+        11,
+        17,
+        17
+      ],
+      "top_retrieval_score": 0.7449,
+      "recall_at_k": 1.0,
+      "citation_valid": 0,
+      "correctness_score": 0.0,
+      "unsupported_claim": 0,
+      "latency_ms": 61669.0,
+      "memory_rss_mb": 4122.2,
+      "needs_human_review": 1,
+      "notes": "Incorrect abstention on answerable question (retrieval or prompt miss)."
+    },
+    {
+      "question_id": "H09",
+      "category": "hard",
+      "question": "Which topics are covered in Unit IV (Threads) and Unit V (Event Driven Programming) of Java Programming?",
+      "expected_answer": "Unit IV covers Java Thread Model, Main Thread, Thread Priorities, Synchronization, Inter thread Communication, and Multithreading; Unit V covers Graphics programming, Frame, event handlers, adapter classes, mouse events, and AWT event hierarchy.",
+      "expected_pages": [
+        70
+      ],
+      "generated_answer": "{\n  \"answer\": \"Unit IV (Threads) covers: Java Thread Model, Main Thread, Creating a Thread, Creating Multiple Threads, Thread Priorities, Synchronization, Inter-thread Communication, Suspending, Resuming, and Stopping Threads, and Using Multithreading.\",\n  \"abstained\": false,\n  \"citations\": [\n    {\n      \"page\": 70,\n      \"quote\": \"Java Thread Model \u2013 Main Thread \u2013 Creating a Thread \u2013 Creating Multiple Threads \u2013 Thread Priorities \u2013",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 70,
+          "passage": "70 | P a g e A p p r o v e d b y E l e v e n t h A c a d e m i c C o u n c i l \nUNIT \u2013 IV \u2013THREADS \n(9) \nJava Thread Model \u2013 Main Thread \u2013 Creating a Thread \u2013 Creating Multiple Threads \u2013\u2013 Thread \nPriorities \u2013 Synchroniza",
+          "chunk_id": "doc_28f92a4a9b_p70_c191",
+          "section_heading": "UNIT \u2013 IV \u2013THREADS",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        70,
+        204,
+        69,
+        91
+      ],
+      "top_retrieval_score": 0.8442,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 47568.9,
+      "memory_rss_mb": 4017.4,
+      "needs_human_review": 1,
+      "notes": "Key-term match 0.60; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "H10",
+      "category": "hard",
+      "question": "How many Open Elective Course (OEC) credits are required in total across Semesters VI and VII, and how does that compare to AICTE's recommendation?",
+      "expected_answer": "Semester VI has 3 OEC credits and Semester VII has 6 OEC credits, totaling 9 OEC credits (5.6%), which matches AICTE's recommended 9 credits (6%).",
+      "expected_pages": [
+        18,
+        10,
+        11
+      ],
+      "generated_answer": "{\n  \"answer\": \"Semester VI: 9 credits (from the table on PAGE 18), Semester VII: 16 credits (from PAGE 11, E9 and E10). Total OEC credits = 25 credits.\",\n  \"abstained\": false,\n  \"citations\": [\n    {\n      \"page\": 18,\n      \"quote\": \"Total OEC credits in Semester VI: 9\"\n    },\n    {\n      \"page\": 11",
+      "abstained": 0,
+      "grounding_status": "grounded",
+      "citations": [
+        {
+          "document_id": "doc_28f92a4a9b",
+          "document_title": "B.Tech Artificial Intelligence & Data Science (R22) \u2014 Curriculum & Syllabi",
+          "page_number": 18,
+          "passage": "18 | P a g e A p p r o v e d b y T w e l f t h A c a d e m i c C o u n c i l \n \n \n \n \nSemester/ \nCategory \nHSMC \nBSC \nPCC \nESC \nEEC \nPEC \nOEC \nTotal \nI \n4 \n8 \n \n10 \n \n \n \n22 \nII \n4 \n7 \n \n12 \n \n \n \n23 \nIII \n \n4 \n19",
+          "chunk_id": "doc_28f92a4a9b_p18_c42",
+          "section_heading": "S.NO. COURSE",
+          "verified": true,
+          "verification_reason": "Matched extracted page text and retrieved chunk",
+          "overlap_score": 1.0
+        }
+      ],
+      "retrieved_pages": [
+        18,
+        17,
+        11,
+        10
+      ],
+      "top_retrieval_score": 0.826,
+      "recall_at_k": 1.0,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 75744.9,
+      "memory_rss_mb": 4017.4,
+      "needs_human_review": 1,
+      "notes": "Key-term match 0.67; recall@k=1.0; citation_valid=1."
+    },
+    {
+      "question_id": "U01",
+      "category": "not_in_document",
+      "question": "What is the annual tuition fee and hostel fee charged for B.Tech AI and Data Science students in INR?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        1,
+        5,
+        7,
+        18
+      ],
+      "top_retrieval_score": 0.6653,
+      "recall_at_k": null,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 44461.5,
+      "memory_rss_mb": 4017.4,
+      "needs_human_review": 0,
+      "notes": "Correctly abstained on unanswerable question."
+    },
+    {
+      "question_id": "U02",
+      "category": "not_in_document",
+      "question": "What was the highest placement CTC package offered to the 2024 graduating batch of Nandha Engineering College?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        1,
+        5,
+        6,
+        5
+      ],
+      "top_retrieval_score": 0.7157,
+      "recall_at_k": null,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 27095.5,
+      "memory_rss_mb": 4017.4,
+      "needs_human_review": 0,
+      "notes": "Correctly abstained on unanswerable question."
+    },
+    {
+      "question_id": "U03",
+      "category": "not_in_document",
+      "question": "What is the hostel curfew time and visitor policy for first-year residential students?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        19,
+        11,
+        130,
+        13
+      ],
+      "top_retrieval_score": 0.5886,
+      "recall_at_k": null,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 35076.9,
+      "memory_rss_mb": 3994.1,
+      "needs_human_review": 0,
+      "notes": "Correctly abstained on unanswerable question."
+    },
+    {
+      "question_id": "U04",
+      "category": "not_in_document",
+      "question": "Who is the current Chief Financial Officer and Registrar of Anna University Chennai?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        1,
+        5,
+        5,
+        113
+      ],
+      "top_retrieval_score": 0.6891,
+      "recall_at_k": null,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 48511.1,
+      "memory_rss_mb": 3970.7,
+      "needs_human_review": 0,
+      "notes": "Correctly abstained on unanswerable question."
+    },
+    {
+      "question_id": "U05",
+      "category": "not_in_document",
+      "question": "How many megawatts of rooftop solar power generation capacity are installed on the Nandha Engineering College campus?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "generated_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "abstained": 1,
+      "grounding_status": "abstained",
+      "citations": [],
+      "retrieved_pages": [
+        1,
+        5,
+        5,
+        188
+      ],
+      "top_retrieval_score": 0.6643,
+      "recall_at_k": null,
+      "citation_valid": 1,
+      "correctness_score": 1.0,
+      "unsupported_claim": 0,
+      "latency_ms": 10080.9,
+      "memory_rss_mb": 3970.7,
+      "needs_human_review": 0,
+      "notes": "Correctly abstained on unanswerable question."
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "metadata": {
+    "title": "25 Indian State Private Universities — AI-Enabled Campus Readiness Assessment",
+    "category_policy": "Strictly UGC-listed State Private Universities (established under State Legislature Acts). Privately managed Deemed-to-be Universities (e.g., VIT, MAHE, BITS Pilani, SRMIST, Amrita) are intentionally excluded from this cohort to avoid mixing statutory categories.",
+    "data_collected_date": "2026-12-27",
+    "public_sources_only": true,
+    "note_on_missing_data": "Criteria lacking detailed public disclosure (especially institutional data-governance/AI ethics policies or internal GPU cluster counts) are scored conservatively and flagged in evidence_flags so missing public evidence is never misrepresented as zero capability."
+  },
+  "universities": [
+    {
+      "id": "u01",
+      "name": "Shiv Nadar University, Delhi-NCR",
+      "category": "State Private (IoE)",
+      "state": "Uttar Pradesh",
+      "city": "Greater Noida",
+      "website": "https://snu.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (UP Act); Institution of Eminence (IoE).",
+      "highlights": "NIRF 2025 Overall ranked with score 72.19; School of Engineering offers CSE, AI & Data Science research tracks; multidisciplinary research ecosystem.",
+      "ratings": { "ai_ds_capability": 4.6, "digital_infra": 4.4, "research_ecosystem": 4.7, "industry_innovation": 4.2, "institutional_scale": 4.0, "governance_security": 4.1 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": true },
+      "sources": [
+        { "title": "NIRF 2025 Overall Ranking — MoE India", "url": "https://www.nirfindia.org/Rankings/2025/OverallRanking.html", "accessed": "2026-12-27" },
+        { "title": "SNU Mandatory Disclosure — NIRF", "url": "https://snu.edu.in/home/mandatory-disclosure/national-institutional-ranking-framework-nirf/", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u02",
+      "name": "Chandigarh University",
+      "category": "State Private",
+      "state": "Punjab",
+      "city": "Mohali",
+      "website": "https://www.cuchd.in",
+      "eligibility_evidence": "UGC-recognized State Private University (Punjab Act); NAAC A+.",
+      "highlights": "NIRF 2025 University rank #19; 150+ disciplines; dedicated AI/ML, Data Science & Cloud programs; large campus scale with broad industry recruitment.",
+      "ratings": { "ai_ds_capability": 4.3, "digital_infra": 4.2, "research_ecosystem": 4.1, "industry_innovation": 4.5, "institutional_scale": 4.7, "governance_security": 3.5 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "NIRF 2025 University Ranking — MoE India", "url": "https://www.nirfindia.org/Rankings/2025/UniversityRanking.html", "accessed": "2026-12-27" },
+        { "title": "Chandigarh University Official Website", "url": "https://www.cuchd.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u03",
+      "name": "PES University",
+      "category": "State Private",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "website": "https://pes.edu",
+      "eligibility_evidence": "UGC-listed State Private University (Karnataka Act).",
+      "highlights": "Bengaluru tech-corridor location; flagship B.Tech CSE (AI & ML) and Data Science tracks; strong recruiter and startup adjacency; research centers in computing.",
+      "ratings": { "ai_ds_capability": 4.5, "digital_infra": 4.1, "research_ecosystem": 3.9, "industry_innovation": 4.4, "institutional_scale": 3.9, "governance_security": 3.6 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "PES University Official Website", "url": "https://pes.edu", "accessed": "2026-12-27" },
+        { "title": "UGC State Private Universities Directory", "url": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP/iOg==", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u04",
+      "name": "Amity University, Noida",
+      "category": "State Private",
+      "state": "Uttar Pradesh",
+      "city": "Noida",
+      "website": "https://www.amity.edu",
+      "eligibility_evidence": "UGC-listed State Private University under Section 2(f) (UP Act).",
+      "highlights": "Large multi-campus research university; dedicated AI, Data Science & Cybersecurity programs; extensive patent filings and global campus network.",
+      "ratings": { "ai_ds_capability": 4.2, "digital_infra": 4.1, "research_ecosystem": 4.0, "industry_innovation": 4.1, "institutional_scale": 4.8, "governance_security": 3.8 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": true },
+      "sources": [
+        { "title": "UGC State Private Universities Directory", "url": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP/iOg==", "accessed": "2026-12-27" },
+        { "title": "Amity University Official Website", "url": "https://www.amity.edu", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u05",
+      "name": "Plaksha University",
+      "category": "State Private",
+      "state": "Punjab",
+      "city": "Mohali",
+      "website": "https://plaksha.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Punjab Act).",
+      "highlights": "Purpose-built technology university focused on Computer Science, AI, Data Science, Robotics & Cyber-Physical Systems with founder/industry backing.",
+      "ratings": { "ai_ds_capability": 4.7, "digital_infra": 4.4, "research_ecosystem": 3.8, "industry_innovation": 4.4, "institutional_scale": 2.9, "governance_security": 4.0 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Plaksha University Official Website", "url": "https://plaksha.edu.in", "accessed": "2026-12-27" },
+        { "title": "UGC State Private Universities Directory", "url": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP/iOg==", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u06",
+      "name": "O.P. Jindal Global University",
+      "category": "State Private (IoE)",
+      "state": "Haryana",
+      "city": "Sonipat",
+      "website": "https://jgu.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Haryana Act); Institution of Eminence (IoE).",
+      "highlights": "Jindal Centre for Digital Sciences (JCDS) offers DASCA-accredited M.Sc. in AI & Data Science; strong governance, law & AI policy orientation.",
+      "ratings": { "ai_ds_capability": 3.8, "digital_infra": 3.9, "research_ecosystem": 4.1, "industry_innovation": 3.9, "institutional_scale": 4.0, "governance_security": 4.6 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": true },
+      "sources": [
+        { "title": "JGU Jindal Centre for Digital Sciences", "url": "https://jgu.edu.in/jcds/admissions/msc-in-artificial-intelligence-data-science", "accessed": "2026-12-27" },
+        { "title": "O.P. Jindal Global University Website", "url": "https://jgu.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u07",
+      "name": "Manipal University Jaipur",
+      "category": "State Private",
+      "state": "Rajasthan",
+      "city": "Jaipur",
+      "website": "https://jaipur.manipal.edu",
+      "eligibility_evidence": "UGC-listed State Private University (Rajasthan Act); established 2011.",
+      "highlights": "Strong B.Tech CSE (AI/ML, Data Science, IoT) offerings; residential digital campus; established research and incubator network.",
+      "ratings": { "ai_ds_capability": 4.1, "digital_infra": 4.2, "research_ecosystem": 3.7, "industry_innovation": 4.0, "institutional_scale": 4.2, "governance_security": 3.5 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Manipal University Jaipur Official Website", "url": "https://jaipur.manipal.edu", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u08",
+      "name": "Ahmedabad University",
+      "category": "State Private",
+      "state": "Gujarat",
+      "city": "Ahmedabad",
+      "website": "https://ahduni.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University — Section 2(f) & 12B (Gujarat Act).",
+      "highlights": "Research-oriented private university with UGC 12B status; School of Engineering and Applied Science offering computing, ML & data analytics.",
+      "ratings": { "ai_ds_capability": 4.0, "digital_infra": 3.9, "research_ecosystem": 4.2, "industry_innovation": 3.8, "institutional_scale": 3.4, "governance_security": 3.9 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "UGC State Private Universities Directory (2(f) & 12B)", "url": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP/iOg==", "accessed": "2026-12-27" },
+        { "title": "Ahmedabad University Official Website", "url": "https://ahduni.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u09",
+      "name": "Lovely Professional University",
+      "category": "State Private",
+      "state": "Punjab",
+      "city": "Phagwara",
+      "website": "https://www.lpu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Punjab Act).",
+      "highlights": "Very large student scale and modern campus network; B.Tech CSE AI/ML & Data Science programs; active patent and placement ecosystem.",
+      "ratings": { "ai_ds_capability": 3.9, "digital_infra": 4.0, "research_ecosystem": 3.7, "industry_innovation": 4.1, "institutional_scale": 4.9, "governance_security": 3.2 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Lovely Professional University Official Website", "url": "https://www.lpu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u10",
+      "name": "Nirma University",
+      "category": "State Private",
+      "state": "Gujarat",
+      "city": "Ahmedabad",
+      "website": "https://nirmauni.ac.in",
+      "eligibility_evidence": "UGC-listed State Private University (Gujarat Act).",
+      "highlights": "Well-established engineering institute; B.Tech CSE/AI & M.Tech Data Science tracks; strong academic rigor and research publication base.",
+      "ratings": { "ai_ds_capability": 4.0, "digital_infra": 3.9, "research_ecosystem": 3.9, "industry_innovation": 3.7, "institutional_scale": 3.8, "governance_security": 3.6 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Nirma University Official Website", "url": "https://nirmauni.ac.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u11",
+      "name": "Bennett University",
+      "category": "State Private",
+      "state": "Uttar Pradesh",
+      "city": "Greater Noida",
+      "website": "https://www.bennett.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (UP Act).",
+      "highlights": "Times Group university; School of Computer Science Engineering & Technology emphasizes AI, DS, Cloud & Cybersecurity; modern campus facilities.",
+      "ratings": { "ai_ds_capability": 4.2, "digital_infra": 4.0, "research_ecosystem": 3.3, "industry_innovation": 4.0, "institutional_scale": 3.4, "governance_security": 3.4 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Bennett University Official Website", "url": "https://www.bennett.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u12",
+      "name": "Mahindra University",
+      "category": "State Private",
+      "state": "Telangana",
+      "city": "Hyderabad",
+      "website": "https://www.mahindrauniversity.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Telangana Act).",
+      "highlights": "École Centrale School of Engineering; strong AI, Computational & Data Science focus; global academic partnerships and Hyderabad tech corridor access.",
+      "ratings": { "ai_ds_capability": 4.2, "digital_infra": 3.9, "research_ecosystem": 3.5, "industry_innovation": 3.9, "institutional_scale": 3.1, "governance_security": 3.4 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Mahindra University Official Website", "url": "https://www.mahindrauniversity.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u13",
+      "name": "SRM University – AP",
+      "category": "State Private",
+      "state": "Andhra Pradesh",
+      "city": "Amaravati",
+      "website": "https://srmap.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (AP Act).",
+      "highlights": "Separate statutory State Private University from SRMIST (deemed); research-focused CSE/AI/Data Science programs with strong faculty recruitment.",
+      "ratings": { "ai_ds_capability": 4.0, "digital_infra": 3.8, "research_ecosystem": 3.8, "industry_innovation": 3.6, "institutional_scale": 3.2, "governance_security": 3.3 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "SRM University AP Official Website", "url": "https://srmap.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u14",
+      "name": "Shiv Nadar University Chennai",
+      "category": "State Private",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "website": "https://www.snuchennai.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (TN Act).",
+      "highlights": "Focused B.Tech AI & Data Science and IoT programs under the Shiv Nadar Foundation; strong selectivity and Chennai IT corridor ecosystem.",
+      "ratings": { "ai_ds_capability": 4.2, "digital_infra": 3.7, "research_ecosystem": 3.3, "industry_innovation": 3.6, "institutional_scale": 2.6, "governance_security": 3.6 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "SNU Chennai Official Website", "url": "https://www.snuchennai.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u15",
+      "name": "Ashoka University",
+      "category": "State Private",
+      "state": "Haryana",
+      "city": "Sonipat",
+      "website": "https://www.ashoka.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Haryana Act).",
+      "highlights": "Strong multidisciplinary research culture (NIRF 2022 University #88, 2,127 students, 83 PhD scholars); Computer Science & Data Science tracks; strong AI ethics/governance dialogue.",
+      "ratings": { "ai_ds_capability": 3.4, "digital_infra": 3.5, "research_ecosystem": 3.9, "industry_innovation": 3.3, "institutional_scale": 3.1, "governance_security": 4.2 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": true },
+      "sources": [
+        { "title": "Ashoka University Official Website", "url": "https://www.ashoka.edu.in", "accessed": "2026-12-27" },
+        { "title": "Ashoka University NIRF Profile Summary", "url": "https://www.nirfrank.in/college/ashoka-university-nirf-ranking", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u16",
+      "name": "UPES",
+      "category": "State Private",
+      "state": "Uttarakhand",
+      "city": "Dehradun",
+      "website": "https://www.upes.ac.in",
+      "eligibility_evidence": "UGC-listed State Private University (Uttarakhand Act).",
+      "highlights": "School of Computer Science with specialized AI/ML, Data Science, Cloud & Cybersecurity tracks; applied industry-aligned curriculum.",
+      "ratings": { "ai_ds_capability": 3.8, "digital_infra": 3.7, "research_ecosystem": 3.5, "industry_innovation": 3.8, "institutional_scale": 3.9, "governance_security": 3.4 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "UPES Official Website", "url": "https://www.upes.ac.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u17",
+      "name": "Chitkara University",
+      "category": "State Private",
+      "state": "Punjab",
+      "city": "Rajpura",
+      "website": "https://www.chitkara.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Punjab Act).",
+      "highlights": "Strong applied engineering programs in AI, Data Science & Cyber Security; active startup/incubation hub and industry-integrated labs.",
+      "ratings": { "ai_ds_capability": 3.7, "digital_infra": 3.7, "research_ecosystem": 3.4, "industry_innovation": 3.9, "institutional_scale": 3.8, "governance_security": 3.2 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Chitkara University Official Website", "url": "https://www.chitkara.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u18",
+      "name": "RV University",
+      "category": "State Private",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "website": "https://rvu.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Karnataka Act).",
+      "highlights": "New-age university backed by RV Educational Institutions in Bengaluru; dedicated School of Computer Science & Engineering focusing on AI, DS & Software Systems.",
+      "ratings": { "ai_ds_capability": 3.9, "digital_infra": 3.6, "research_ecosystem": 3.1, "industry_innovation": 3.8, "institutional_scale": 2.8, "governance_security": 3.4 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": false, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "RV University Official Website", "url": "https://rvu.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u19",
+      "name": "BML Munjal University",
+      "category": "State Private",
+      "state": "Haryana",
+      "city": "Gurugram",
+      "website": "https://www.bmu.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Haryana Act).",
+      "highlights": "Hero Group initiative in NCR; School of Engineering & Technology with AI, Data Science & Cyber Security focus; strong corporate mentorship.",
+      "ratings": { "ai_ds_capability": 3.7, "digital_infra": 3.6, "research_ecosystem": 3.1, "industry_innovation": 3.8, "institutional_scale": 2.9, "governance_security": 3.3 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "BML Munjal University Official Website", "url": "https://www.bmu.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u20",
+      "name": "Pandit Deendayal Energy University",
+      "category": "State Private",
+      "state": "Gujarat",
+      "city": "Gandhinagar",
+      "website": "https://www.pdpu.ac.in",
+      "eligibility_evidence": "UGC-listed State Private University (Gujarat Act).",
+      "highlights": "Strong technical infrastructure and energy/industrial analytics research; expanding CSE, AI & Data Science enrollment.",
+      "ratings": { "ai_ds_capability": 3.5, "digital_infra": 3.8, "research_ecosystem": 3.6, "industry_innovation": 3.6, "institutional_scale": 3.6, "governance_security": 3.2 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "PDEU Official Website", "url": "https://www.pdpu.ac.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u21",
+      "name": "Sharda University",
+      "category": "State Private",
+      "state": "Uttar Pradesh",
+      "city": "Greater Noida",
+      "website": "https://www.sharda.ac.in",
+      "eligibility_evidence": "UGC-listed State Private University (UP Act).",
+      "highlights": "Large multidisciplinary campus in NCR with B.Tech CSE (AI/ML, Data Science) and international student diversity.",
+      "ratings": { "ai_ds_capability": 3.5, "digital_infra": 3.5, "research_ecosystem": 3.2, "industry_innovation": 3.3, "institutional_scale": 4.2, "governance_security": 3.0 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Sharda University Official Website", "url": "https://www.sharda.ac.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u22",
+      "name": "Galgotias University",
+      "category": "State Private",
+      "state": "Uttar Pradesh",
+      "city": "Greater Noida",
+      "website": "https://www.galgotiasuniversity.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (UP Act).",
+      "highlights": "High-enrollment private university offering AI, ML, Data Science & Cloud specializations; active hackathon culture.",
+      "ratings": { "ai_ds_capability": 3.5, "digital_infra": 3.4, "research_ecosystem": 3.0, "industry_innovation": 3.4, "institutional_scale": 4.3, "governance_security": 2.9 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Galgotias University Official Website", "url": "https://www.galgotiasuniversity.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u23",
+      "name": "Woxsen University",
+      "category": "State Private",
+      "state": "Telangana",
+      "city": "Hyderabad",
+      "website": "https://woxsen.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Telangana Act).",
+      "highlights": "Modern residential campus near Hyderabad with dedicated AI & Robotics programs and School of Technology focus.",
+      "ratings": { "ai_ds_capability": 3.7, "digital_infra": 3.7, "research_ecosystem": 2.9, "industry_innovation": 3.5, "institutional_scale": 2.7, "governance_security": 3.1 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": false, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "Woxsen University Official Website", "url": "https://woxsen.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u24",
+      "name": "Alliance University",
+      "category": "State Private",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "website": "https://www.alliance.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (Karnataka Act) — listed as Sr. No. 20 in UGC directory.",
+      "highlights": "Bengaluru location; School of Engineering & Design offers B.Tech CSE (AI & ML / Data Science) alongside strong management and law schools.",
+      "ratings": { "ai_ds_capability": 3.4, "digital_infra": 3.5, "research_ecosystem": 3.0, "industry_innovation": 3.4, "institutional_scale": 3.5, "governance_security": 3.1 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": false },
+      "sources": [
+        { "title": "UGC State Private Universities Directory", "url": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP/iOg==", "accessed": "2026-12-27" },
+        { "title": "Alliance University Official Website", "url": "https://www.alliance.edu.in", "accessed": "2026-12-27" }
+      ]
+    },
+    {
+      "id": "u25",
+      "name": "Krea University",
+      "category": "State Private",
+      "state": "Andhra Pradesh",
+      "city": "Sri City",
+      "website": "https://krea.edu.in",
+      "eligibility_evidence": "UGC-listed State Private University (AP Act).",
+      "highlights": "Interwoven learning model with Computer Science, Data Science & AI ethics orientation; smaller scale with strong research mentorship.",
+      "ratings": { "ai_ds_capability": 3.1, "digital_infra": 3.4, "research_ecosystem": 3.3, "industry_innovation": 3.1, "institutional_scale": 2.4, "governance_security": 3.8 },
+      "evidence_flags": { "ai_ds_capability": true, "digital_infra": true, "research_ecosystem": true, "industry_innovation": true, "institutional_scale": true, "governance_security": true },
+      "sources": [
+        { "title": "Krea University Official Website", "url": "https://krea.edu.in", "accessed": "2026-12-27" }
+      ]
+    }
+  ]
+}

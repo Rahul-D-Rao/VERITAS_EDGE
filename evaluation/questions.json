@@ -1,0 +1,240 @@
+{
+  "version": "1.0",
+  "document_title": "B.Tech Artificial Intelligence & Data Science (R22) — Curriculum & Syllabi",
+  "document_file": "BTech_AIDS_R22_Curriculum_Syllabus_2024.pdf",
+  "page_count": 235,
+  "created_date": "2026-12-27",
+  "distribution": {
+    "easy": 10,
+    "hard": 10,
+    "not_in_document": 5,
+    "total": 25
+  },
+  "questions": [
+    {
+      "id": "E01",
+      "category": "easy",
+      "question": "Which university is Nandha Engineering College affiliated to?",
+      "expected_answer": "Anna University Chennai.",
+      "expected_pages": [1],
+      "key_terms": ["Anna University", "Chennai"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E02",
+      "category": "easy",
+      "question": "From which academic year is the R22 B.Tech AI and Data Science curriculum applicable?",
+      "expected_answer": "Academic Year 2024-2025 onwards.",
+      "expected_pages": [1],
+      "key_terms": ["2024"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E03",
+      "category": "easy",
+      "question": "What is the course code and category of Professional Communication - I in Semester I?",
+      "expected_answer": "Course code 22EYA01, category HSMC, with 3 credits.",
+      "expected_pages": [5, 12],
+      "key_terms": ["22EYA01", "HSMC"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E04",
+      "category": "easy",
+      "question": "What is the prerequisite for Professional Communication - II (22EYA02)?",
+      "expected_answer": "22EYA01 (Professional Communication - I).",
+      "expected_pages": [6, 12],
+      "key_terms": ["22EYA01"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E05",
+      "category": "easy",
+      "question": "What is the course code for Artificial Intelligence in Semester III?",
+      "expected_answer": "22AIC05 (category PCC, 3 credits).",
+      "expected_pages": [7],
+      "key_terms": ["22AIC05"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E06",
+      "category": "easy",
+      "question": "Which semester offers Deep Learning (22AIC13)?",
+      "expected_answer": "Semester V.",
+      "expected_pages": [9],
+      "key_terms": ["Semester V", "V", "22AIC13"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E07",
+      "category": "easy",
+      "question": "How many credits are assigned to Project Work (22AID01) in Semester VIII?",
+      "expected_answer": "10 credits (20 practical hours per week).",
+      "expected_pages": [11, 17],
+      "key_terms": ["10", "22AID01"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E08",
+      "category": "easy",
+      "question": "What is the total number of credits for the entire B.Tech AI and Data Science R22 program?",
+      "expected_answer": "161 total credits.",
+      "expected_pages": [18],
+      "key_terms": ["161"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E09",
+      "category": "easy",
+      "question": "What is the course code for Blockchain Technology under Vertical IV (IoT)?",
+      "expected_answer": "22AIX32 (3 credits, PEC).",
+      "expected_pages": [16],
+      "key_terms": ["22AIX32"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "E10",
+      "category": "easy",
+      "question": "What is the course code for Principles of Management under Management Electives?",
+      "expected_answer": "22GEA02 (3 credits, HSMC).",
+      "expected_pages": [17],
+      "key_terms": ["22GEA02"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H01",
+      "category": "hard",
+      "question": "How do the total credits and Professional Core Courses (PCC) credits in the R22 curriculum compare against the AICTE Model Curriculum recommendations?",
+      "expected_answer": "R22 has 161 total credits (53 PCC credits, 32.9%) compared to AICTE's recommended 163 total credits (59 PCC credits, 36%).",
+      "expected_pages": [18],
+      "key_terms": ["161", "163", "53", "59"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H02",
+      "category": "hard",
+      "question": "Which semester carries the highest total credit load in the R22 curriculum, and how many credits does it have?",
+      "expected_answer": "Semester IV has the highest load with 25 credits (7 BSC + 18 PCC).",
+      "expected_pages": [18, 8],
+      "key_terms": ["IV", "25"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H03",
+      "category": "hard",
+      "question": "Compare the Programme Elective Courses (PEC) credit allocation and percentage in R22 against the AICTE Model Curriculum.",
+      "expected_answer": "R22 allocates 21 PEC credits (13.0%), whereas AICTE recommends 12 PEC credits (7%).",
+      "expected_pages": [18],
+      "key_terms": ["21", "12", "13"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H04",
+      "category": "hard",
+      "question": "What are the prerequisites listed for Algorithms (22AIC06) and Data Structures using C Laboratory (22AIP01)?",
+      "expected_answer": "Algorithms (22AIC06) requires 22AIC01 (Data Structures using C), and Data Structures using C Laboratory (22AIP01) lists 22CSP01 as prerequisite.",
+      "expected_pages": [7, 13],
+      "key_terms": ["22AIC01", "22CSP01"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H05",
+      "category": "hard",
+      "question": "List the credit breakdown across all eight semesters that sum to the 161 total credits.",
+      "expected_answer": "22 + 23 + 23 + 25 + 22 + 20 + 16 + 10 = 161 credits across Semesters I to VIII.",
+      "expected_pages": [18],
+      "key_terms": ["22", "23", "25", "20", "16", "10", "161"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H06",
+      "category": "hard",
+      "question": "Which courses under Vertical I (Machine Intelligence) have course codes 22AIX01 through 22AIX05?",
+      "expected_answer": "22AIX01 Knowledge Engineering, 22AIX02 Recommender Systems, 22AIX03 Soft Computing, 22AIX04 Optimization Techniques, and 22AIX05 Computer Vision.",
+      "expected_pages": [15],
+      "key_terms": ["Knowledge Engineering", "Recommender Systems", "Soft Computing", "Optimization Techniques", "Computer vision"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H07",
+      "category": "hard",
+      "question": "In the 22AIC10 Machine Learning course, what are the weightages of CO1, CO2, and CO3 in the end semester examination?",
+      "expected_answer": "CO1 has 20%, CO2 has 20%, and CO3 (apply unsupervised learning) has 20% or as listed on page 95.",
+      "expected_pages": [95],
+      "key_terms": ["20%", "CO1", "CO2", "CO3"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H08",
+      "category": "hard",
+      "question": "Which Employability Enhancement Courses (EEC) appear in Semesters VII and VIII, and what is the combined EEC credit total?",
+      "expected_answer": "22GED02 Internship/Industrial Training (2 credits, Sem VII) and 22AID01 Project Work (10 credits, Sem VIII), totaling 12 EEC credits.",
+      "expected_pages": [11, 17, 18],
+      "key_terms": ["22GED02", "22AID01", "12"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H09",
+      "category": "hard",
+      "question": "Which topics are covered in Unit IV (Threads) and Unit V (Event Driven Programming) of Java Programming?",
+      "expected_answer": "Unit IV covers Java Thread Model, Main Thread, Thread Priorities, Synchronization, Inter thread Communication, and Multithreading; Unit V covers Graphics programming, Frame, event handlers, adapter classes, mouse events, and AWT event hierarchy.",
+      "expected_pages": [70],
+      "key_terms": ["Thread", "Synchronization", "Multithreading", "AWT", "event"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "H10",
+      "category": "hard",
+      "question": "How many Open Elective Course (OEC) credits are required in total across Semesters VI and VII, and how does that compare to AICTE's recommendation?",
+      "expected_answer": "Semester VI has 3 OEC credits and Semester VII has 6 OEC credits, totaling 9 OEC credits (5.6%), which matches AICTE's recommended 9 credits (6%).",
+      "expected_pages": [18, 10, 11],
+      "key_terms": ["9", "3", "6"],
+      "ground_truth_status": "verified"
+    },
+    {
+      "id": "U01",
+      "category": "not_in_document",
+      "question": "What is the annual tuition fee and hostel fee charged for B.Tech AI and Data Science students in INR?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "key_terms": [],
+      "ground_truth_status": "verified_absent"
+    },
+    {
+      "id": "U02",
+      "category": "not_in_document",
+      "question": "What was the highest placement CTC package offered to the 2024 graduating batch of Nandha Engineering College?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "key_terms": [],
+      "ground_truth_status": "verified_absent"
+    },
+    {
+      "id": "U03",
+      "category": "not_in_document",
+      "question": "What is the hostel curfew time and visitor policy for first-year residential students?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "key_terms": [],
+      "ground_truth_status": "verified_absent"
+    },
+    {
+      "id": "U04",
+      "category": "not_in_document",
+      "question": "Who is the current Chief Financial Officer and Registrar of Anna University Chennai?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "key_terms": [],
+      "ground_truth_status": "verified_absent"
+    },
+    {
+      "id": "U05",
+      "category": "not_in_document",
+      "question": "How many megawatts of rooftop solar power generation capacity are installed on the Nandha Engineering College campus?",
+      "expected_answer": "I could not find sufficient evidence to answer this question in the selected document.",
+      "expected_pages": [],
+      "key_terms": [],
+      "ground_truth_status": "verified_absent"
+    }
+  ]
+}
